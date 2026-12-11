@@ -14,3 +14,4 @@ jobs:
             workspace: C:\\Users\\rajanikumari.v.NONPROD\\IBM\\devopstest\\workspaceUI
             project: Project1201
             suite: Wikitest.testsuite
+            exportReport: "type=unified;format=pdf;folder=Exportedreport102;filename=testreport"
