@@ -6,7 +6,7 @@ on: workflow_dispatch
 jobs:
     WebUI-Action:
         name: Rational Functional Tester - UI Test
-        runs-on: self-hosted
+        runs-on: ubuntu-latest
         steps:
          - name: Rational Functional Tester - UI Test
            uses: IBM/devopsauto-uitest-actions@main
